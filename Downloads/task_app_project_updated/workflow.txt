@@ -14,7 +14,7 @@ git add workflow.txt
 git commit -m "Documented Git workflow steps"
 
 # Add remote
-git remote add origin https://github.com/yourusername/task-app.git
+git remote add origin https://github.com/yourusername/TASK-APP.git
 
 # Push to GitHub
 git push -u origin main
